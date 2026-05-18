@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ikke Stol På Refleksjonen Din</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="jumpScareOverlay" class="jump-scare-overlay hidden">
+      <img
+        id="jumpScareImage"
+        class="jump-scare-image"
+        src="face.png"
+        alt="Jumpscare image"
+      />
+      <div id="jumpScareFace" class="jump-scare-face">◉_◉</div>
+      <div id="jumpScareText" class="jump-scare-text">IKKE SE PÅ DEN</div>
+      <audio
+        id="jumpScareAudio"
+        src="sounds/jumpscare.mp3"
+        preload="auto"
+      ></audio>
+    </div>
+
+    <main class="container">
+      <h1 id="title">Ikke Stol På Refleksjonen Din</h1>
+
+      <div class="stats">
+        <p>Sanity: <span id="sanity">100</span></p>
+        <p>Mirror Trust: <span id="mirrorTrust">0</span></p>
+      </div>
+
+      <p id="statusMessage"></p>
+
+      <img
+        id="sceneImage"
+        class="scene-image"
+        src="scene image"
+        alt="Scene image"
+      />
+
+      <p id="story"></p>
+
+      <div id="choices"></div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
